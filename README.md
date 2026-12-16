@@ -1,4 +1,4 @@
-# Sistem Database Booking Lapangan (`db_booking_lapangan`)
+# Quest 2 MySQL - Manipulasi & Pengambilan Data Lanjutan dengan SQL
 
 Repositori ini berisi rancangan skema database relasional serta query manipulasi dan pengambilan data menggunakan **MySQL / MariaDB** untuk studi kasus sistem reservasi lapangan olahraga.
 
