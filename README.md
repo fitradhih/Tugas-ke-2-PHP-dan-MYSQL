@@ -10,3 +10,7 @@ Repositori ini berisi rancangan skema database relasional serta query manipulasi
 * **Pencarian Booking per Pengguna:** Memfilter data reservasi berdasarkan nama pengguna menggunakan klausa `WHERE` dan `LIKE`.
 * **Filter & Pengurutan Jadwal:** Menampilkan seluruh transaksi pada bulan tertentu dan mengurutkannya secara kronologis dengan `ORDER BY`.
 * **Statistik Penggunaan Lapangan:** Menghitung jumlah reservasi pada setiap lapangan menggunakan fungsi agregat `COUNT()` dan `GROUP BY`.
+
+## Isi File
+- File dokumentasi PDF tugas (sesuaikan dengan nama file PDF yang di-upload)
+- `data.sql` (skrip pembuatan database, tabel, relasi, dan data sampel)
